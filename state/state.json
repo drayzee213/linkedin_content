@@ -25,31 +25,10 @@
   "2125090431117508725",
   "2125917117526540700",
   "2125995984400654658",
-  "2126184852148138338"
+  "2126184852148138338",
+  "2126703284819751200"
  ],
  "pending": {
-  "2125917117526540700": {
-   "id": "2125917117526540700",
-   "url": "https://x.com/akella/status/2125917117526540700",
-   "text": "Codevember 2026 / 20 / Cocoon  \n\nhttps://t.co/ivhgppIKxZ\n\nUsing neural precomputed radiance transfer, inspired by @onirenaud experiments. I might've used too much geometry 😅, apologies to your gpu!\n#threejs https://t.co/6vjUM1fwrv",
-   "author": "akella",
-   "author_name": "akella",
-   "likes": 222,
-   "reposts": 19,
-   "views": 26800,
-   "created": 1795693113,
-   "duration": 26.0,
-   "video_url": "https://video.twimg.com/amplify_video/2125916882800607232/vid/avc1/1024x1024/FTjgdlvhWCVuDKnS.mp4",
-   "reason": "Creative Coding mit klar benannter Technik (three.js, neural precomputed radiance transfer), kurzes Video, echtes Ergebnis statt Promo, kein generatives KI-Video.",
-   "post_text": "Für Codevember hat akella mit „Cocoon“ eine three.js-Szene gebaut, die neural precomputed radiance transfer nutzt. Spannend finde ich, dass ein neuronales Netz hier vorberechnetes Licht liefert und so realistische Beleuchtung im Browser in Echtzeit läuft. Für alle, die WebGL und Motion zusammendenken, ist das ein guter Hinweis darauf, wohin interaktive 3D-Looks gerade gehen.",
-   "hashtags": [
-    "#MotionDesign",
-    "#threejs",
-    "#CreativeCoding"
-   ],
-   "sent": 1795713399,
-   "msg_id": 57
-  },
   "2125995984400654658": {
    "id": "2125995984400654658",
    "url": "https://x.com/MengTo/status/2125995984400654658",
@@ -93,6 +72,28 @@
    ],
    "sent": 1795880922,
    "msg_id": 61
+  },
+  "2126703284819751200": {
+   "id": "2126703284819751200",
+   "url": "https://x.com/vladkrutenyuk/status/2126703284819751200",
+   "text": "That GTA 6 impostor optimization blew up recently.\nI made my own version in @threejs on Kvyverse, with a tutorial article and full source.\n\nLive demo:\nhttps://t.co/ehi88JdAKn\n\nAnd here's the source, you can open it right in the engine/editor in your browser:\nhttps://t.co/HVc15OMjPy\n\nFor the assets I used Blender with Claude Opus 5.5 over MCP.\n\n#kvyverse #threejs #webgpu #gamedev",
+   "author": "vladkrutenyuk",
+   "author_name": "Vladislav Kruteniuk",
+   "likes": 930,
+   "reposts": 88,
+   "views": 32567,
+   "created": 1795880549,
+   "duration": 42.966,
+   "video_url": "https://video.twimg.com/amplify_video/2126703113801207808/vid/avc1/1836x1080/eOackSLEhF5ULwTP.mp4?tag=29",
+   "reason": "Konkrete WebGL/Three.js-Technik (Impostor-Optimierung) im echten Einsatz, mit Tutorial und offenem Source. Assets per Blender über MCP mit Claude als sinnvoller KI-Arbeitsschritt. Kein Promo-Trailer, keine generative Bild- oder Videogenerierung.",
+   "post_text": "Die Impostor-Optimierung, über die bei GTA 6 gerade alle reden, hier nachgebaut in Three.js, inklusive Tutorial und Source. Für alle, die 3D-Szenen im Browser bauen, finde ich das eine nützliche Technik, um viele Objekte performant darzustellen. Die Assets kommen aus Blender, gesteuert mit Claude über MCP.",
+   "hashtags": [
+    "#threejs",
+    "#WebGL",
+    "#MotionDesign"
+   ],
+   "sent": 1795967457,
+   "msg_id": 63
   }
  },
  "feedback": [
