@@ -1,4 +1,13 @@
-<!-- Stand: 2026-11-23 -->
-, statt im Werbeton zu übertreiben.
-
-**Einschränkung:** Mein Suchkontingent war nach wenigen Abfragen aufgebraucht. Es fehlen deshalb Daten zu Blender, Rotoscoping-Tools, WebGL und Creative Coding sowie zu Hashtags aus dem DACH-Raum.
+<!-- Stand: 2026-11-30 -->
+- **Hinweis zur Datenlage:** Nur wenige Quellen stammen aus den letzten 4 Wochen. Die meisten LinkedIn-Daten sind 1–8 Monate alt. Für den DACH-Raum habe ich keine eigenen Daten zu Motion-Design-Hashtags oder Trendthemen auf LinkedIn gefunden.
+- **Länge:** Ideal für Feed-Videos sind 30–90 Sekunden (dataslayer, justpollen, 3dstory). Im vertikalen Video-Feed laufen kurze Clips mit 15–60 Sekunden besser, besonders wenn sie loopen (authoredup). Sprout Social nennt 15–30 Sekunden und eine typische Sehdauer von 13–15 Sekunden.
+- **Format:** 9:16 hochkant (1080×1920, unter 3 Minuten) für den eigenen vertikalen Video-Feed. Alternativ 1:1. Immer direkt bei LinkedIn hochladen, keine YouTube-Links (sendspark, dataslayer, aicarousels).
+- **Ranking-Signal:** Wie viel vom Video angeschaut wird, zählt mehr als Likes. Kurze Videos, die bis zum Ende gesehen werden, gewinnen (sendspark, dev.to). Außerdem zählen Verweildauer, Speichern und durchdachte Kommentare (oktopost).
+- **Hook:** Die ersten 3 Sekunden entscheiden (opus.pro, vor 32 Tagen; ligosocial). Kein Logo-Intro und kein „Hallo zusammen“, sondern direkt mit dem Punkt oder der Spannung starten. Für das Fachpublikum Problem und Versprechen in etwa 3,5 Sekunden nennen (ugcmax). Für die Nische heißt das: mit dem stärksten Frame der Animation oder dem Vorher/Nachher des Workflows einsteigen.
+- **Ton aus:** Etwa 91 % schauen ohne Ton. Darum Untertitel oder Text-Overlays einsetzen (dataslayer, via-digital).
+- **Aufbau:** Hook (0–3 s), dann eine Kernaussage oder Demo (bis ca. 60 s), am Ende eine kurze Handlungsaufforderung (linkedinpreview).
+- **Posting-Zeiten:** Werktags in Ortszeit. Laut Sprout Social Dienstag bis Donnerstag ab 11 Uhr bis in den Nachmittag. Laut Buffer werktags 15–20 Uhr, am stärksten Mittwoch um 16 Uhr (compleadly). Laut kanbox (vor 6 Tagen) funktionieren Videos nachmittags von 14–17 Uhr besser. Wochenende vermeiden.
+- **Hashtags:** 3–5 passende, spezifische Tags. Mehr als 5 drücken die Reichweite (Brixon, botdog). Hashtags sortieren den Post nur thematisch ein und bringen laut viralbrain etwa +9 % Reichweite. Laut Sprout Social kann man Hashtags auf LinkedIn nicht mehr folgen, die Plattform richtet sich nach Keywords. Darum Tool-Namen auch im Text nennen.
+- **Hashtags für die Nische:** Plattformübergreifend häufig zusammen genutzt werden #motiongraphics, #motiondesign, #aftereffects, #animation, #3d und #c4d (displaypurposes, tagsfinder). Belege speziell für LinkedIn DACH fehlen.
+- **Aktuelle Tool-Themen mit sinnvoller KI:** In After Effects gibt es neu „Object Matte“ für KI-Rotoscoping und den Next-Gen Roto Brush (Adobe Community, styleframe, vor 41 Tagen). Dazu kommt Mask Prompter v3 von aescripts mit KI-Rotoscoping und Tiefenkarten aus 2D (creativetoolshub).
+- **Weitere Tool-Themen:** Blender 5.0 mit Mograph-Werkzeugen, X-Particles kommt für Blender. Cavalry 2.5 bringt Referencing für Teamarbeit und neue Deformer. Maxon hat ein Cloner-Upgrade, Rive einen sehr kleinen GPU-Layer für Echtzeit-Animation, und Cascadeur erleichtert Character-Animation (School of Motion, Okt.–Dez. 2025, also nicht mehr ganz aktuell).
