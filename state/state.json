@@ -26,53 +26,10 @@
   "2125917117526540700",
   "2125995984400654658",
   "2126184852148138338",
-  "2126703284819751200"
+  "2126703284819751200",
+  "2127158632764821865"
  ],
  "pending": {
-  "2125995984400654658": {
-   "id": "2125995984400654658",
-   "url": "https://x.com/MengTo/status/2125995984400654658",
-   "text": "I built an endless three.js motorcycle ride with GPT-6.2 Astra. I used parallax and fisheye camera tricks to achieve this.\n\nUrl: https://t.co/DQYUszScvd\n\nSkills open-sourced:\nFisheye https://t.co/8MAqpzyZzZ\nParallax https://t.co/gxmkeQIInU\nParticles & sky https://t.co/6k8rPyDaO1\n\nInspiration: https://t.co/QL4yrp8CEP",
-   "author": "MengTo",
-   "author_name": "Meng To",
-   "likes": 4054,
-   "reposts": 321,
-   "views": 183905,
-   "created": 1795711916,
-   "duration": 40.0,
-   "video_url": "https://video.twimg.com/ext_tw_video/2125995879584985088/pu/vid/avc1/1280x720/YdGTkchFEzobnDxS.mp4?tag=12",
-   "reason": "Creative Coding mit three.js und klar benannten Techniken (Parallax, Fisheye-Kamera). KI dient hier als Werkzeug für Code, nicht für Bildgenerierung. Die Skills sind offengelegt. Das Video ist kurz und zeigt das Ergebnis, keine Promo.",
-   "post_text": "Eine endlose Motorradfahrt im Browser, gebaut mit three.js und GPT-6.2 Astra. Die Wirkung kommt über Parallax und eine Fisheye-Kamera zustande. Nützlich finde ich, dass die Bausteine für Fisheye, Parallax sowie Partikel und Himmel einzeln als Skills offengelegt sind. So lässt sich die Technik zerlegen und auf eigene Web-Animationen übertragen.",
-   "hashtags": [
-    "#CreativeCoding",
-    "#threejs",
-    "#MotionDesign"
-   ],
-   "sent": 1795798658,
-   "msg_id": 59
-  },
-  "2126184852148138338": {
-   "id": "2126184852148138338",
-   "url": "https://x.com/teddyaisi/status/2126184852148138338",
-   "text": "Last Train · 01:17 AM.\n\nInspired by @javpixel_art's recent post, I built a 45s J-Horror MiniDV short in pure code with three.js. (no Blender, no UE5)\n\n2K 60fps.\n\nStack: @threejs, GPT Astra 6.2, Gemini 4 Neon, Claude Opus 5.5, @ElevenLabs .\n\nSound on. https://t.co/EbRfFwTYN6",
-   "author": "teddyaisi",
-   "author_name": "Teddy",
-   "likes": 616,
-   "reposts": 52,
-   "views": 258430,
-   "created": 1795756946,
-   "duration": 45.0,
-   "video_url": "https://video.twimg.com/amplify_video/2126179747235524608/vid/avc1/2560x1440/vUb0tvpZM0rD7Wsw.mp4?tag=29",
-   "reason": "Creative Coding mit three.js: ein kurzer J-Horror-Clip im MiniDV-Look, komplett im Code gebaut, ohne Blender oder UE5. Es gibt keine generierten Frames, die LLMs schreiben nur den Code. Das Video ist kurz (45 s), das Tool klar benennbar und es zeigt das fertige Ergebnis statt eines Promo-Trailers.",
-   "post_text": "Ein 45-Sekunden-Horrorclip im MiniDV-Look, komplett in three.js gecodet, ohne Blender oder Unreal. Spannend finde ich, dass hier kein Bild generiert wurde. Die Sprachmodelle schreiben nur den Code, Look und Kamera entstehen im Browser in 2K mit 60fps. Für Motion Designer zeigt das, wie weit WebGL als Werkzeug für atmosphärische Sequenzen inzwischen reicht.",
-   "hashtags": [
-    "#MotionDesign",
-    "#CreativeCoding",
-    "#threejs"
-   ],
-   "sent": 1795880922,
-   "msg_id": 61
-  },
   "2126703284819751200": {
    "id": "2126703284819751200",
    "url": "https://x.com/vladkrutenyuk/status/2126703284819751200",
@@ -94,6 +51,28 @@
    ],
    "sent": 1795967457,
    "msg_id": 63
+  },
+  "2127158632764821865": {
+   "id": "2127158632764821865",
+   "url": "https://x.com/javpixel_art/status/2127158632764821865",
+   "text": "Introducing \"Attack!\"  🐲\n\nPushing the boundaries of what's possible with @threejs  in terms of cinematic realism.\n\nThis piece was particularly challenging, involving complex physics simulations across many elements on screen.\n\nThe soundtrack was created with Suno as a small tribute to Frank Sinatra.\n\nI'll be sharing more details about the creative and technical process over the next few days.\n\n4K 60fps - Sound on 🔊\n\n#threejs #codevember",
+   "author": "javpixel_art",
+   "author_name": "Jav",
+   "likes": 989,
+   "reposts": 62,
+   "views": 166755,
+   "created": 1795989113,
+   "duration": 62.6,
+   "video_url": "https://video.twimg.com/amplify_video/2127157857493667840/vid/avc1/2880x2160/juR2xW6whryOtpRU.mp4?tag=29",
+   "reason": "Creative Coding in Three.js mit filmischem Anspruch und Physiksimulation über viele Elemente. Handwerklich starke Web-Animation, kein Produkt-Promo, klar benennbare Technik, 63 Sekunden.",
+   "post_text": "„Attack!“ ist eine Drachenszene, die komplett in Three.js läuft, mit Physiksimulationen über viele Elemente gleichzeitig. Mich interessiert daran, wie weit sich Echtzeit im Browser inzwischen an Cinematic-Look heranschieben lässt. Für Motion Designer, die zwischen klassischem Rendering und WebGL abwägen, ist das ein guter Maßstab. Der Autor will in den nächsten Tagen den technischen Prozess dahinter zeigen.",
+   "hashtags": [
+    "#MotionDesign",
+    "#threejs",
+    "#CreativeCoding"
+   ],
+   "sent": 1796067724,
+   "msg_id": 65
   }
  },
  "feedback": [
