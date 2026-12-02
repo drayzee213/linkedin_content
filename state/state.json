@@ -30,28 +30,6 @@
   "2127158632764821865"
  ],
  "pending": {
-  "2126703284819751200": {
-   "id": "2126703284819751200",
-   "url": "https://x.com/vladkrutenyuk/status/2126703284819751200",
-   "text": "That GTA 6 impostor optimization blew up recently.\nI made my own version in @threejs on Kvyverse, with a tutorial article and full source.\n\nLive demo:\nhttps://t.co/ehi88JdAKn\n\nAnd here's the source, you can open it right in the engine/editor in your browser:\nhttps://t.co/HVc15OMjPy\n\nFor the assets I used Blender with Claude Opus 5.5 over MCP.\n\n#kvyverse #threejs #webgpu #gamedev",
-   "author": "vladkrutenyuk",
-   "author_name": "Vladislav Kruteniuk",
-   "likes": 930,
-   "reposts": 88,
-   "views": 32567,
-   "created": 1795880549,
-   "duration": 42.966,
-   "video_url": "https://video.twimg.com/amplify_video/2126703113801207808/vid/avc1/1836x1080/eOackSLEhF5ULwTP.mp4?tag=29",
-   "reason": "Konkrete WebGL/Three.js-Technik (Impostor-Optimierung) im echten Einsatz, mit Tutorial und offenem Source. Assets per Blender über MCP mit Claude als sinnvoller KI-Arbeitsschritt. Kein Promo-Trailer, keine generative Bild- oder Videogenerierung.",
-   "post_text": "Die Impostor-Optimierung, über die bei GTA 6 gerade alle reden, hier nachgebaut in Three.js, inklusive Tutorial und Source. Für alle, die 3D-Szenen im Browser bauen, finde ich das eine nützliche Technik, um viele Objekte performant darzustellen. Die Assets kommen aus Blender, gesteuert mit Claude über MCP.",
-   "hashtags": [
-    "#threejs",
-    "#WebGL",
-    "#MotionDesign"
-   ],
-   "sent": 1795967457,
-   "msg_id": 63
-  },
   "2127158632764821865": {
    "id": "2127158632764821865",
    "url": "https://x.com/javpixel_art/status/2127158632764821865",
