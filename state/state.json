@@ -27,30 +27,31 @@
   "2125995984400654658",
   "2126184852148138338",
   "2126703284819751200",
-  "2127158632764821865"
+  "2127158632764821865",
+  "2128219331331043551"
  ],
  "pending": {
-  "2127158632764821865": {
-   "id": "2127158632764821865",
-   "url": "https://x.com/javpixel_art/status/2127158632764821865",
-   "text": "Introducing \"Attack!\"  🐲\n\nPushing the boundaries of what's possible with @threejs  in terms of cinematic realism.\n\nThis piece was particularly challenging, involving complex physics simulations across many elements on screen.\n\nThe soundtrack was created with Suno as a small tribute to Frank Sinatra.\n\nI'll be sharing more details about the creative and technical process over the next few days.\n\n4K 60fps - Sound on 🔊\n\n#threejs #codevember",
-   "author": "javpixel_art",
-   "author_name": "Jav",
-   "likes": 989,
-   "reposts": 62,
-   "views": 166755,
-   "created": 1795989113,
-   "duration": 62.6,
-   "video_url": "https://video.twimg.com/amplify_video/2127157857493667840/vid/avc1/2880x2160/juR2xW6whryOtpRU.mp4?tag=29",
-   "reason": "Creative Coding in Three.js mit filmischem Anspruch und Physiksimulation über viele Elemente. Handwerklich starke Web-Animation, kein Produkt-Promo, klar benennbare Technik, 63 Sekunden.",
-   "post_text": "„Attack!“ ist eine Drachenszene, die komplett in Three.js läuft, mit Physiksimulationen über viele Elemente gleichzeitig. Mich interessiert daran, wie weit sich Echtzeit im Browser inzwischen an Cinematic-Look heranschieben lässt. Für Motion Designer, die zwischen klassischem Rendering und WebGL abwägen, ist das ein guter Maßstab. Der Autor will in den nächsten Tagen den technischen Prozess dahinter zeigen.",
+  "2128219331331043551": {
+   "id": "2128219331331043551",
+   "url": "https://x.com/GoogleDesign/status/2128219331331043551",
+   "text": "Our team set out to push @YouTube Recap 2026 in a bolder, more expressive direction. Here’s how the visual design came together 🎨\n\nDesigners, PMs, and engineers jammed on rough prototypes and tested them with real people until we landed on tangible keepsakes—bringing YouTube, Music, and Artist Recaps under one roof with custom 3D art, platform Easter eggs, and Rive animations that turn your Daily Rhythm into perforated ticket stubs and viewing receipts.  \n\nUnpack your year at https://t.co/851aeQEzrp #YouTubeRecap #DesignCraft",
+   "author": "GoogleDesign",
+   "author_name": "Google Design",
+   "likes": 215,
+   "reposts": 19,
+   "views": 10611,
+   "created": 1796242003,
+   "duration": 14.0,
+   "video_url": "https://video.twimg.com/amplify_video/2128219285181091840/vid/avc1/1920x1080/C0lG9vUqs9hYi8aQ.mp4?tag=29",
+   "reason": "Rive im echten Produkteinsatz (YouTube Recap 2026), kurzes Video mit fertigem Ergebnis und Einblick in den Designprozess statt Tool-Promo. Passt zu handwerklich starker Animation und Micro-Interactions.",
+   "post_text": "Google Design zeigt, wie das YouTube Recap 2026 entstanden ist, mit eigener 3D-Art und Rive-Animationen. Mir gefällt, dass Rive hier in einem Produkt dieser Größe läuft und Nutzungsdaten wie den Daily Rhythm in perforierte Tickets und Kassenbons verwandelt. Ein gutes Beispiel dafür, wie Motion Design direkt im Interface landet statt als gerendertes Video.",
    "hashtags": [
     "#MotionDesign",
-    "#threejs",
-    "#CreativeCoding"
+    "#Rive",
+    "#Animation"
    ],
-   "sent": 1796067724,
-   "msg_id": 65
+   "sent": 1796285355,
+   "msg_id": 67
   }
  },
  "feedback": [
