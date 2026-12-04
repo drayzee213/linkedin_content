@@ -28,7 +28,8 @@
   "2126184852148138338",
   "2126703284819751200",
   "2127158632764821865",
-  "2128219331331043551"
+  "2128219331331043551",
+  "2128476776074768684"
  ],
  "pending": {
   "2128219331331043551": {
@@ -52,6 +53,28 @@
    ],
    "sent": 1796285355,
    "msg_id": 67
+  },
+  "2128476776074768684": {
+   "id": "2128476776074768684",
+   "url": "https://x.com/akella/status/2128476776074768684",
+   "text": "Codevember 2026 / 24 / Nest  \n\nhttps://t.co/Ceh2PzU7CB \nProcedural forest, 362Kb download size, 5 million triangles on screen 👀. Also autumn and winter versions.\n\n#threejs https://t.co/dIGmCWINmT",
+   "author": "akella",
+   "author_name": "akella",
+   "likes": 369,
+   "reposts": 32,
+   "views": 24251,
+   "created": 1796303383,
+   "duration": 18.0,
+   "video_url": "https://video.twimg.com/amplify_video/2128476273269714944/vid/avc1/1024x1024/SdSV82nmBlyFrijM.mp4",
+   "reason": "Creative Coding mit Three.js, kurzer Clip (18 s), handwerklich stark, keine generative KI und kein Werbeton. Konkrete technische Eckdaten im Tweet.",
+   "post_text": "Ein prozeduraler Wald in Three.js, der nur 362 KB lädt und trotzdem 5 Millionen Dreiecke rendert. Entstanden ist er als Beitrag zum Codevember, dazu gibt es eine Herbst- und eine Winterversion. Mich interessiert daran vor allem das Verhältnis von Dateigröße zu Bildfülle. Für Web-Projekte ist prozedurale Generierung oft der sauberere Weg als schwere Assets.",
+   "hashtags": [
+    "#CreativeCoding",
+    "#threejs",
+    "#MotionDesign"
+   ],
+   "sent": 1796368491,
+   "msg_id": 69
   }
  },
  "feedback": [
