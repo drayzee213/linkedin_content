@@ -29,31 +29,10 @@
   "2126703284819751200",
   "2127158632764821865",
   "2128219331331043551",
-  "2128476776074768684"
+  "2128476776074768684",
+  "2128806897797017875"
  ],
  "pending": {
-  "2128219331331043551": {
-   "id": "2128219331331043551",
-   "url": "https://x.com/GoogleDesign/status/2128219331331043551",
-   "text": "Our team set out to push @YouTube Recap 2026 in a bolder, more expressive direction. Here’s how the visual design came together 🎨\n\nDesigners, PMs, and engineers jammed on rough prototypes and tested them with real people until we landed on tangible keepsakes—bringing YouTube, Music, and Artist Recaps under one roof with custom 3D art, platform Easter eggs, and Rive animations that turn your Daily Rhythm into perforated ticket stubs and viewing receipts.  \n\nUnpack your year at https://t.co/851aeQEzrp #YouTubeRecap #DesignCraft",
-   "author": "GoogleDesign",
-   "author_name": "Google Design",
-   "likes": 215,
-   "reposts": 19,
-   "views": 10611,
-   "created": 1796242003,
-   "duration": 14.0,
-   "video_url": "https://video.twimg.com/amplify_video/2128219285181091840/vid/avc1/1920x1080/C0lG9vUqs9hYi8aQ.mp4?tag=29",
-   "reason": "Rive im echten Produkteinsatz (YouTube Recap 2026), kurzes Video mit fertigem Ergebnis und Einblick in den Designprozess statt Tool-Promo. Passt zu handwerklich starker Animation und Micro-Interactions.",
-   "post_text": "Google Design zeigt, wie das YouTube Recap 2026 entstanden ist, mit eigener 3D-Art und Rive-Animationen. Mir gefällt, dass Rive hier in einem Produkt dieser Größe läuft und Nutzungsdaten wie den Daily Rhythm in perforierte Tickets und Kassenbons verwandelt. Ein gutes Beispiel dafür, wie Motion Design direkt im Interface landet statt als gerendertes Video.",
-   "hashtags": [
-    "#MotionDesign",
-    "#Rive",
-    "#Animation"
-   ],
-   "sent": 1796285355,
-   "msg_id": 67
-  },
   "2128476776074768684": {
    "id": "2128476776074768684",
    "url": "https://x.com/akella/status/2128476776074768684",
@@ -75,6 +54,28 @@
    ],
    "sent": 1796368491,
    "msg_id": 69
+  },
+  "2128806897797017875": {
+   "id": "2128806897797017875",
+   "url": "https://x.com/maxinspo/status/2128806897797017875",
+   "text": "Make your UI feel more refined.\n36 everyday micro-interactions → https://t.co/Q5TX601GL7 https://t.co/Zj3lfXrqTE",
+   "author": "maxinspo",
+   "author_name": "Max",
+   "likes": 513,
+   "reposts": 43,
+   "views": 33870,
+   "created": 1796382090,
+   "duration": 12.051,
+   "video_url": "https://video.twimg.com/amplify_video/2128806840662188032/vid/avc1/1080x1350/KDr4iDZolKQsjsYp.mp4?tag=29",
+   "reason": "Einziger Tweet, der klar in die Nische passt: Micro-Interactions für UI, ein kurzer Clip von 12 Sekunden ohne generative KI. Die übrigen Tweets sind Serien-Fancontent, KI-Hype, Prompt-Bait oder Jobsuche. Den Clip von techboo_ kann ich ohne Kontext nicht einordnen.",
+   "post_text": "Eine Sammlung von 36 alltäglichen Micro-Interactions, die zeigt, wie viel kleine UI-Animationen ausmachen. Ich finde solche Referenzen nützlich, weil Motion im Interface oft erst ganz am Ende mitgedacht wird. Gerade die unscheinbaren Momente entscheiden darüber, ob sich ein Produkt durchdacht anfühlt.",
+   "hashtags": [
+    "#MotionDesign",
+    "#MicroInteractions",
+    "#UIDesign"
+   ],
+   "sent": 1796486085,
+   "msg_id": 71
   }
  },
  "feedback": [
