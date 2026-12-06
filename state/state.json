@@ -30,31 +30,10 @@
   "2127158632764821865",
   "2128219331331043551",
   "2128476776074768684",
-  "2128806897797017875"
+  "2128806897797017875",
+  "2129172036773900725"
  ],
  "pending": {
-  "2128476776074768684": {
-   "id": "2128476776074768684",
-   "url": "https://x.com/akella/status/2128476776074768684",
-   "text": "Codevember 2026 / 24 / Nest  \n\nhttps://t.co/Ceh2PzU7CB \nProcedural forest, 362Kb download size, 5 million triangles on screen 👀. Also autumn and winter versions.\n\n#threejs https://t.co/dIGmCWINmT",
-   "author": "akella",
-   "author_name": "akella",
-   "likes": 369,
-   "reposts": 32,
-   "views": 24251,
-   "created": 1796303383,
-   "duration": 18.0,
-   "video_url": "https://video.twimg.com/amplify_video/2128476273269714944/vid/avc1/1024x1024/SdSV82nmBlyFrijM.mp4",
-   "reason": "Creative Coding mit Three.js, kurzer Clip (18 s), handwerklich stark, keine generative KI und kein Werbeton. Konkrete technische Eckdaten im Tweet.",
-   "post_text": "Ein prozeduraler Wald in Three.js, der nur 362 KB lädt und trotzdem 5 Millionen Dreiecke rendert. Entstanden ist er als Beitrag zum Codevember, dazu gibt es eine Herbst- und eine Winterversion. Mich interessiert daran vor allem das Verhältnis von Dateigröße zu Bildfülle. Für Web-Projekte ist prozedurale Generierung oft der sauberere Weg als schwere Assets.",
-   "hashtags": [
-    "#CreativeCoding",
-    "#threejs",
-    "#MotionDesign"
-   ],
-   "sent": 1796368491,
-   "msg_id": 69
-  },
   "2128806897797017875": {
    "id": "2128806897797017875",
    "url": "https://x.com/maxinspo/status/2128806897797017875",
@@ -76,6 +55,28 @@
    ],
    "sent": 1796486085,
    "msg_id": 71
+  },
+  "2129172036773900725": {
+   "id": "2129172036773900725",
+   "url": "https://x.com/nagasawa_item/status/2129172036773900725",
+   "text": "「Move by Hand」\n・Rigged WebXR hand, Loop-subdivided to 18k verts\n・Frosted-glass blur: skin split into 9 layers by distance to glass, light cut by exp(−σ·t)\n・Glass moves only while finger pads touch it\n・1 wheel = 1 slide of 100vh, 0 px snap error, endless\n\n#threejs #webgl https://t.co/boOroSnVsn",
+   "author": "nagasawa_item",
+   "author_name": "nagasawa | ITEM | Web Developer",
+   "likes": 827,
+   "reposts": 61,
+   "views": 45040,
+   "created": 1796469146,
+   "duration": 20.633,
+   "video_url": "https://video.twimg.com/amplify_video/2129171654484033536/vid/avc1/1920x1198/CL3eFL8hPLLcgWMW.mp4",
+   "reason": "Handwerklich starkes WebGL-/three.js-Experiment mit geriggter Hand, Frosted-Glass-Blur und präziser Scroll-Interaktion. Kurzes Video (21 s), klar benennbare Technik, keine generative KI, kein Werbeton.",
+   "post_text": "Ein Scroll-Experiment in three.js, bei dem eine geriggte Hand eine Milchglasscheibe verschiebt. Für den Frosted-Glass-Effekt wird die Haut je nach Abstand zum Glas in neun Ebenen zerlegt. Das Glas bewegt sich nur, solange die Fingerkuppen es berühren, und jeder Scroll-Schritt springt exakt eine Slide weiter. Ich finde, man sieht hier gut, wie viel Handwerk in einer scheinbar simplen Scroll-Interaktion steckt.",
+   "hashtags": [
+    "#MotionDesign",
+    "#WebGL",
+    "#threejs"
+   ],
+   "sent": 1796572598,
+   "msg_id": 73
   }
  },
  "feedback": [
