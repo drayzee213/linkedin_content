@@ -31,31 +31,10 @@
   "2128219331331043551",
   "2128476776074768684",
   "2128806897797017875",
-  "2129172036773900725"
+  "2129172036773900725",
+  "2129502677675672022"
  ],
  "pending": {
-  "2128806897797017875": {
-   "id": "2128806897797017875",
-   "url": "https://x.com/maxinspo/status/2128806897797017875",
-   "text": "Make your UI feel more refined.\n36 everyday micro-interactions → https://t.co/Q5TX601GL7 https://t.co/Zj3lfXrqTE",
-   "author": "maxinspo",
-   "author_name": "Max",
-   "likes": 513,
-   "reposts": 43,
-   "views": 33870,
-   "created": 1796382090,
-   "duration": 12.051,
-   "video_url": "https://video.twimg.com/amplify_video/2128806840662188032/vid/avc1/1080x1350/KDr4iDZolKQsjsYp.mp4?tag=29",
-   "reason": "Einziger Tweet, der klar in die Nische passt: Micro-Interactions für UI, ein kurzer Clip von 12 Sekunden ohne generative KI. Die übrigen Tweets sind Serien-Fancontent, KI-Hype, Prompt-Bait oder Jobsuche. Den Clip von techboo_ kann ich ohne Kontext nicht einordnen.",
-   "post_text": "Eine Sammlung von 36 alltäglichen Micro-Interactions, die zeigt, wie viel kleine UI-Animationen ausmachen. Ich finde solche Referenzen nützlich, weil Motion im Interface oft erst ganz am Ende mitgedacht wird. Gerade die unscheinbaren Momente entscheiden darüber, ob sich ein Produkt durchdacht anfühlt.",
-   "hashtags": [
-    "#MotionDesign",
-    "#MicroInteractions",
-    "#UIDesign"
-   ],
-   "sent": 1796486085,
-   "msg_id": 71
-  },
   "2129172036773900725": {
    "id": "2129172036773900725",
    "url": "https://x.com/nagasawa_item/status/2129172036773900725",
@@ -77,6 +56,28 @@
    ],
    "sent": 1796572598,
    "msg_id": 73
+  },
+  "2129502677675672022": {
+   "id": "2129502677675672022",
+   "url": "https://x.com/BausPjam/status/2129502677675672022",
+   "text": "We also have a pretty streamlined workflow for bringing Blender Geometry Nodes into Three.js, which we've been using throughout the development of our new website. \nA brand-new @clipoone  website is coming soon! https://t.co/Ncid34EXNx",
+   "author": "BausPjam",
+   "author_name": "Chien Pham",
+   "likes": 738,
+   "reposts": 32,
+   "views": 23412,
+   "created": 1796547977,
+   "duration": 6.985,
+   "video_url": "https://video.twimg.com/amplify_video/2129502181011369984/vid/avc1/3014x1862/57uonOQvbsfs9ajh.mp4",
+   "reason": "Kurzer Einblick in einen echten Produktions-Workflow: Blender Geometry Nodes werden nach Three.js gebracht, im Einsatz für eine neue Website. Das Video ist kurz, die Technik klar benennbar, es ist keine generative KI und kein Tool-Trailer.",
+   "post_text": "Mir ist dieser Workflow aufgefallen, der Blender Geometry Nodes direkt nach Three.js bringt. Das Team von Clipoone setzt ihn für seine neue Website ein. Für Motion Designer ist das spannend, weil sich prozedurale Setups aus Blender so im Browser weiterverwenden lassen und nicht für WebGL neu gebaut werden müssen. Genau an dieser Schnittstelle zwischen 3D-Tool und Web geht sonst viel Zeit verloren.",
+   "hashtags": [
+    "#MotionDesign",
+    "#Blender",
+    "#threejs"
+   ],
+   "sent": 1796674148,
+   "msg_id": 75
   }
  },
  "feedback": [
