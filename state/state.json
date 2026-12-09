@@ -32,52 +32,31 @@
   "2128476776074768684",
   "2128806897797017875",
   "2129172036773900725",
-  "2129502677675672022"
+  "2129502677675672022",
+  "2130735116523589952"
  ],
  "pending": {
-  "2129172036773900725": {
-   "id": "2129172036773900725",
-   "url": "https://x.com/nagasawa_item/status/2129172036773900725",
-   "text": "「Move by Hand」\n・Rigged WebXR hand, Loop-subdivided to 18k verts\n・Frosted-glass blur: skin split into 9 layers by distance to glass, light cut by exp(−σ·t)\n・Glass moves only while finger pads touch it\n・1 wheel = 1 slide of 100vh, 0 px snap error, endless\n\n#threejs #webgl https://t.co/boOroSnVsn",
-   "author": "nagasawa_item",
-   "author_name": "nagasawa | ITEM | Web Developer",
-   "likes": 827,
-   "reposts": 61,
-   "views": 45040,
-   "created": 1796469146,
-   "duration": 20.633,
-   "video_url": "https://video.twimg.com/amplify_video/2129171654484033536/vid/avc1/1920x1198/CL3eFL8hPLLcgWMW.mp4",
-   "reason": "Handwerklich starkes WebGL-/three.js-Experiment mit geriggter Hand, Frosted-Glass-Blur und präziser Scroll-Interaktion. Kurzes Video (21 s), klar benennbare Technik, keine generative KI, kein Werbeton.",
-   "post_text": "Ein Scroll-Experiment in three.js, bei dem eine geriggte Hand eine Milchglasscheibe verschiebt. Für den Frosted-Glass-Effekt wird die Haut je nach Abstand zum Glas in neun Ebenen zerlegt. Das Glas bewegt sich nur, solange die Fingerkuppen es berühren, und jeder Scroll-Schritt springt exakt eine Slide weiter. Ich finde, man sieht hier gut, wie viel Handwerk in einer scheinbar simplen Scroll-Interaktion steckt.",
+  "2130735116523589952": {
+   "id": "2130735116523589952",
+   "url": "https://x.com/papercrowns/status/2130735116523589952",
+   "text": "Client: @RiotGames\n\nWe partnered with Riot Games to reveal @ValorantEsports' 2027 plans across two videos. A city reveal, taking the viewer from a CG cinematic through the 15 Tour stops, and a dedicated Format Explainer packed with 2D motion graphics to deep dive into this year's tournament details.",
+   "author": "papercrowns",
+   "author_name": "Paper Crowns",
+   "likes": 146,
+   "reposts": 11,
+   "views": 4334,
+   "created": 1796841813,
+   "duration": 57.0,
+   "video_url": "https://video.twimg.com/amplify_video/2130735068561723394/vid/avc1/1080x1080/uVUsLpbxhiO6bBdf.mp4?tag=29",
+   "reason": "Fertige Studioarbeit statt Tool-Promo. Papercrowns zeigt für Riot Games ein CG-Cinematic und einen 2D-Motion-Graphics-Explainer, also handwerklich starke Animation aus echter Kundenarbeit. Das Video ist mit 57 Sekunden kurz und klar einzuordnen.",
+   "post_text": "Das Studio Papercrowns hat für Riot Games die VALORANT-Esports-Saison 2027 in zwei Videos animiert. Mir gefällt die Aufteilung zwischen einem CG-Cinematic, das durch die 15 Tour-Stopps führt, und einem eigenen Format-Explainer in 2D Motion Graphics. Gerade bei Turnierformaten mit vielen Regeln ersetzt ein sauber animierter Explainer eine Menge Text.",
    "hashtags": [
     "#MotionDesign",
-    "#WebGL",
-    "#threejs"
+    "#Animation",
+    "#MotionGraphics"
    ],
-   "sent": 1796572598,
-   "msg_id": 73
-  },
-  "2129502677675672022": {
-   "id": "2129502677675672022",
-   "url": "https://x.com/BausPjam/status/2129502677675672022",
-   "text": "We also have a pretty streamlined workflow for bringing Blender Geometry Nodes into Three.js, which we've been using throughout the development of our new website. \nA brand-new @clipoone  website is coming soon! https://t.co/Ncid34EXNx",
-   "author": "BausPjam",
-   "author_name": "Chien Pham",
-   "likes": 738,
-   "reposts": 32,
-   "views": 23412,
-   "created": 1796547977,
-   "duration": 6.985,
-   "video_url": "https://video.twimg.com/amplify_video/2129502181011369984/vid/avc1/3014x1862/57uonOQvbsfs9ajh.mp4",
-   "reason": "Kurzer Einblick in einen echten Produktions-Workflow: Blender Geometry Nodes werden nach Three.js gebracht, im Einsatz für eine neue Website. Das Video ist kurz, die Technik klar benennbar, es ist keine generative KI und kein Tool-Trailer.",
-   "post_text": "Mir ist dieser Workflow aufgefallen, der Blender Geometry Nodes direkt nach Three.js bringt. Das Team von Clipoone setzt ihn für seine neue Website ein. Für Motion Designer ist das spannend, weil sich prozedurale Setups aus Blender so im Browser weiterverwenden lassen und nicht für WebGL neu gebaut werden müssen. Genau an dieser Schnittstelle zwischen 3D-Tool und Web geht sonst viel Zeit verloren.",
-   "hashtags": [
-    "#MotionDesign",
-    "#Blender",
-    "#threejs"
-   ],
-   "sent": 1796674148,
-   "msg_id": 75
+   "sent": 1796852295,
+   "msg_id": 77
   }
  },
  "feedback": [
